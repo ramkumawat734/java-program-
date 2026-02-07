@@ -1,0 +1,37 @@
+package _2D_Array;
+
+public class zig_zag_pattern {
+    public static void print(int arr[][]) {
+
+
+        for (int[] ele : arr) {
+            for (int x : ele) {
+                System.out.print(x + " ");
+            }
+
+        }
+        System.out.println();
+    }
+
+    public static void main(String[] args) {
+
+        int arr[][] = {{1, 2, 3}, {4,5, 6}, {7,8,9}};
+//         print(arr);
+        int m = arr.length;
+        int n = arr[0].length;
+
+        for (int i = m-1; i>=0; i-- ) {
+            if (i % 2 == 0) {
+                for (int j = n-1; j>=0; j--){
+                    System.out.print(arr[i][j]+" ");
+                }
+            }
+            else {
+                for (int j =0;  j<n; j++){
+                    System.out.print(arr[i][j]+" ");
+                }
+            }
+        }
+
+    }
+}
